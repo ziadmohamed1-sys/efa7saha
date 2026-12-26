@@ -1,0 +1,12 @@
+{
+  "name": "افحصها",
+  "short_name": "افحصها",
+  "description": "افحص لينك أو رسالة أو متجر قبل ما تدوس",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f5",
+  "theme_color": "#0f6b5c",
+  "icons": []
+}

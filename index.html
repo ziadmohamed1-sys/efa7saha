@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>افحصها: افحص لينك أو رسالة قبل ما تدوس</title>
+<meta name="description" content="الصق لينك أو رسالة أو عنوان متجر، واعرف لو ده نصب ولا مشبوه ولا مش قادر أحكم، بالأسباب.">
+<meta name="theme-color" content="#0f6b5c">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" aria-hidden="true" class="logo"><path d="M12 2.6 4.4 5.8v6.1c0 4.4 3.2 8.5 7.6 9.5 4.4-1 7.6-5.1 7.6-9.5V5.8L12 2.6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.4 12.1 2.6 2.6 4.7-4.9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h1>افحصها</h1>
+        <p class="tag">افحص قبل ما تدوس</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <p>الصق <strong>لينك</strong>، أو <strong>رسالة</strong> جاتلك على واتساب أو SMS، أو <strong>عنوان متجر</strong>، وأنا أقولك: نصب، ولا مشبوه، ولا ملقيتش علامة خطر. ولو فحص مشتغلش، أقولك مش قادر أحكم. وليه، واعمل إيه.</p>
+  </section>
+
+  <form id="form" class="card inputcard" autocomplete="off">
+    <label for="q" class="lbl">اللي عايز تفحصه</label>
+    <textarea id="q" name="q" rows="5" spellcheck="false"
+      placeholder="مثال:&#10;http://nbe-verify.top/login&#10;أو رسالة: «عزيزي العميل تم إيقاف حسابك، حدث بياناتك من الرابط»&#10;أو: shop-example.com"></textarea>
+    <div class="row">
+      <button type="submit" id="go" class="btn">افحص</button>
+      <button type="button" id="clear" class="btn ghost">مسح</button>
+    </div>
+    <div class="examples">
+      <span class="exlbl">جرّب مثال:</span>
+      <button type="button" class="chip" data-ex="phish">لينك نصب</button>
+      <button type="button" class="chip" data-ex="sms">رسالة SMS</button>
+      <button type="button" class="chip" data-ex="bank">موقع بنك</button>
+    </div>
+    <p class="privacy">اللي بتلصقه بيفضل على تليفونك. مفيش حساب، مفيش تتبع، مفيش سيرفر بيشوف كلامك. <a href="#privacy">التفاصيل</a></p>
+  </form>
+
+  <div id="out" class="out" aria-live="polite"></div>
+
+  <section id="privacy" class="card doc">
+    <h2>الخصوصية بالظبط</h2>
+    <ul>
+      <li>النص اللي بتلصقه <strong>مش بيتبعت لأي مكان</strong>. كل الفحص بيحصل جوه المتصفح.</li>
+      <li>فيه طلب واحد بس بيطلع بره: <strong>اسم الدومين</strong> (زي <span dir="ltr">example.com</span>) لخدمة <span dir="ltr">rdap.org</span> عشان نعرف تاريخ تسجيله. مفيش أي حاجة من الرسالة بتتبعت.</li>
+      <li>وبنحمّل ملفين القوائم من نفس الموقع اللي فتحته (مش من سيرفر تالت).</li>
+      <li>مفيش كوكيز، مفيش تحليلات، مفيش إعلانات. لينك المشاركة بيحط النص بعد <span dir="ltr">#</span> في العنوان، والجزء ده المتصفح مش بيبعته للسيرفر.</li>
+    </ul>
+  </section>
+
+  <section id="limits" class="card doc">
+    <h2>مش قادر أكتشف إيه</h2>
+    <p>الأداة دي بتجمع علامات، مش بتحكم على حد. الحاجات دي بره قدرتها:</p>
+    <ul>
+      <li><strong>الدومينات المصرية</strong> (<span dir="ltr">.eg</span> و<span dir="ltr">.com.eg</span>): مفيش سجل RDAP ليها، فمش بنعرف عمر الدومين. ده بيخلي أقوى إشارة عندنا مش متاحة للمواقع المصرية.</li>
+      <li><strong>المواقع اللي بتبان سليمة فعلاً</strong>: لو الموقع جديد ومش في أي قائمة، ومفيهوش علامات شكلية، ممكن يكون نصب برضه. مفيش أداة تقدر تضمن إن حاجة آمنة.</li>
+      <li><strong>المواقع المخترقة</strong>: موقع قديم ومحترم ممكن يكون متخترق وبيوزع نصب. عمر الدومين مش هيكشف ده.</li>
+      <li><strong>سلسلة التحويلات</strong>: المتصفح مش بيسمحلنا نتبع كل التحويلات لموقع تاني. بنكشف الاختصارات ومعاملات التحويل في اللينك، بس مش بنمشي السلسلة كلها.</li>
+      <li><strong>الصور والكلام الصوتي</strong>: بنفحص نص بس. صورة screenshot أو رسالة صوتية مش بتتفهم.</li>
+      <li><strong>حاجات جوه تطبيقات مقفولة</strong>: لينك جوه تطبيق مش بيوصلنا شكله الحقيقي.</li>
+      <li><strong>محتوى الموقع نفسه</strong>: إحنا مش بنفتح الموقع. ممكن يكون شكله نصب جداً وإحنا مش شايفينه.</li>
+    </ul>
+  </section>
+
+  <section id="sources" class="card doc">
+    <h2>المصادر</h2>
+    <p class="meta" id="metaLine">بيتحمّل…</p>
+    <div id="sourceList"></div>
+    <p class="small">كل سبب في نتيجة الفحص بيقول اسم الفحص اللي طلعه. لو الفحص مشتغلش، بيقولك إنه مشتغلش، ومش بيعتبر السكوت دليل على إن الحاجة سليمة.</p>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <p>افحصها: أداة مجانية.  بتجمع علامات خطر من مصادر عامة، ومش بديل عن الاتصال بالشركة نفسها على رقمها الرسمي.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
