@@ -69,6 +69,7 @@ allegro.pl-heofhc8279362.sbs
 allegro.pl-oferta923411.lol
 allegro.pl55749.top
 allegro.plck.lol
+allegro.plcvm.top
 allegrolokalnie.00123012g94oi2.skin
 allegrolokalnie.dk-oferta729450.sbs
 allegrolokalnie.nr-328743.shop
@@ -147,7 +148,6 @@ clothingoutlets.top
 cns.kurierp0lska.click
 condorgpt-es.live
 conect-trezorcdn.wixstudio.com
-connect-trezor-us-wallet.pages.dev
 cosmopoliuutanism.info
 creativedlock.com
 creditoenlineapichincha.lovable.app
@@ -253,10 +253,8 @@ helpcenterauth.web.app
 helvetisvector.shop
 hepapa.world
 hintyd.pro
-hiworks-ahvylvlsmvupxxgiytuigkeo.pages.dev
 home-meteoraa.wixstudio.com
 homla-eu.top
-huge-emerald-zus3cnuf-dpveom18xboe.edgeone.dev
 hyuyajjakfugdog.site
 i1n7z4k.lat
 ibkknet.site
@@ -276,6 +274,7 @@ inverzo-gpt.org
 investingforbeginners.click
 io-rabbyyapps.wixstudio.com
 isabelline-loafers.shop
+italytoscana.com
 ivorysable.com
 jaduremio.pro
 jako2026.live
@@ -329,6 +328,7 @@ metafb-442nf3o.web.app
 metalchem-flow-pro.base44.app
 mienierentowinia.digital
 mildebeursholm.com
+mitu-apu-3xtm-server-control-panel-dpqzy0po43ou.edgeone.dev
 monterivana.com
 mpgrobalse.web.app
 mukundrasarovarpremiere.com
@@ -351,6 +351,7 @@ norado.shop
 notice.hd-hologram.com
 noviqca.shop
 nswealithpro.net
+o.outlook-0ffice365.com
 o10202030.sbs
 objeccctionable.info
 ochniikpl.sbs
@@ -399,6 +400,7 @@ pl-id-2383.shop
 pl-oferta-6712-321-321.sbs
 plac-solny-spot.lovable.app
 planetaprezentplay.shop
+plcg.lat
 pnuvelbar.digital
 podstcrednex.club
 politbrind.cyou
@@ -455,6 +457,7 @@ sensorneocodrix.digital
 sensorplus500chenix.com
 sesja-0b6m-pkobiznes.pl-rzad.com
 severendange.live
+shaky-sapphire-fruon55e-dp28ar5xu7ml.edgeone.dev
 shareflow.space
 signxture.shop
 skechrs.shop
@@ -524,6 +527,7 @@ urencapitrace.site
 valitancia.net
 valorialys.pro
 valorivex-ai.sbs
+vantagebot.shop
 vastarendoria.digital
 vectpifix.site
 vegainversanza.com
@@ -549,7 +553,6 @@ vinted.pl019273.cfd
 vinted.verkaufsabwicklung2.top
 virgigiudi.cyou
 vmrecordingforyou.firebaseapp.com
-vokog-landing.pages.dev
 volgamalau.cyou
 votingonline.co.in
 w-mabaywatel-gov.com
