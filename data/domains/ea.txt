@@ -46,7 +46,6 @@ allegro.01329h45.mom
 allegro.12300hr594-fd2.quest
 allegro.54341.shop
 allegro.9825x212v1.top
-allegro.digitalyield.sbs
 allegro.dk-fk695.sbs
 allegro.kupujlokalnie-pl.sbs
 allegro.oferta-0283.sbs
@@ -122,7 +121,6 @@ beneficmapance.live
 bexluro.shop
 bexuno.shop
 bialetti-sale.store
-bids-loadedaddr-metadataid.pages.dev
 billingchatgpt.net
 bit-suneko.digital
 bizum-ai-system.com
@@ -258,7 +256,6 @@ ghz.stjoansconventschool.com
 gifop85311.wixsite.com
 glurvextopinai.live
 golvurikenzai.pro
-goods-restaurante-pizzaria-dpz5zglvtrfd.edgeone.dev
 gotinidreshki.com
 gov-parkingqd.top
 gov-pl-aktualizacja.com
@@ -313,7 +310,6 @@ lahorefundmere.live
 lampoinvestecto-it.live
 landmarkcu.us.com
 leonairsoft.com
-lepadframe.cyou
 livestart-legurlive.wixstudio.com
 lnpoct.vz5nve.top
 lokalna-ofeta29097321.sbs
@@ -345,6 +341,7 @@ n88ufd.webwave.dev
 narccon.com
 news-now.net
 nexisfintrading-tech.com
+nextclue-dpp6t9g5auyl.edgeone.dev
 northflow-ai.com
 noumeabourali00120.web.app
 novaraven.top
@@ -386,6 +383,7 @@ ordexiapro.live
 orelyth.digital
 orllen-pl.eu.cc
 os31novas.eu.cc
+outer-purple-a6en5xe3-dpydkcvm6ntd.edgeone.dev
 ouxorami-bellqentra.live
 p-oferta912831732172911.sbs
 packett-id.firebaseapp.com
@@ -513,6 +511,7 @@ swaptainei.click
 swaptoire.net
 synerzy.pro
 tacalsports.com
+tallafingwamnati.click
 tallidancy.digital
 tech-pkobp.pl
 techwells.org
@@ -533,6 +532,7 @@ thetspark.site
 thomasbockhorn.com
 ticchoutye.rest
 tovagovopo.store
+tradifyopption.top
 treassiste.casa
 trelivoxan.com
 trelyzonix-3-com.pages.dev

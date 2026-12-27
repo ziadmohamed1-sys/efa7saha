@@ -29,7 +29,6 @@ aldimart.trevimart.shop
 aldistore.trenunexus.shop
 aldiusa.kqpick.shop
 alebilet.lokalna-oferta46872456.sbs
-alebilet.peto543734.shop
 alebilet.pl-oferta820592.sbs
 alebilet.pl24-przedmioty-vvv.top
 alebilet.transakcja950491.sbs
@@ -189,7 +188,6 @@ erfolgsmeldung.sbs
 esaldi.quorellia-systems.com
 essorinvexaro.shop
 eventchecker-h6.netlify.app
-evil-chocolate-rwt6vvlm-dpe8cxshlhuk.edgeone.dev
 ewollucijapolyakow.site
 facebook-eight-orcin.vercel.app
 fbsuppport100203482348234.firebaseapp.com
