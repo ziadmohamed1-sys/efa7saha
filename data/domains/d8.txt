@@ -105,7 +105,6 @@ azure-storage-billing.storage.googleapis.com
 bafkreieqqb7si3rrnwyyy4bnv46ayawcoigxlgwez6m36fn67bzxf2eyzm.ipfs.inbrowser.link
 benestimazza.shop
 bigorredelvesse.live
-billing.kybersystems.com
 binancevcxq.web.app
 birevaporem.com
 bishopadhikari.com
@@ -159,6 +158,7 @@ de-20-6cf75.firebaseapp.com
 delenimofe.web.app
 democvagra.cyou
 densepatrimesse-ai-fr.com
+dentalcrownswestpalmbeach-dptw6dnl6vkr.edgeone.dev
 disosvarca.cyou
 dk-volatitan.com
 dmca-abuse.cfd
@@ -228,7 +228,6 @@ haxtwexcio.com
 hbmeperiz.store
 helpcenterauth.firebaseapp.com
 helventiq.com
-hmdlh-dpsydpwtzj6t.edgeone.dev
 homlacentrum.shop
 hutchleatherworks.live
 hyrorevionypro.digital
@@ -239,6 +238,7 @@ ikatzocompr.casa
 immediate-galaxy-app.com
 immediateapp.pro
 instantcapextech.com
+interesting-harlequin-u84tlmlw-dpmecaiam8ox.edgeone.dev
 invertexfinevox-app.com
 investissementssecuris.pro
 iostart-ledzercdn.wixstudio.com
@@ -511,7 +511,6 @@ vinted.23912898h54.baby
 vinted.com-numerbiletu19392131.sbs
 vinted.dk-ogolozenie73826.cyou
 vinted.explorepage-pending.com
-vinted.hhgi3488g2.xyz
 vinted.kup-teraz930257.pl
 vinted.pi-75712.lat
 vinted.pi-765178.lat
@@ -538,7 +537,7 @@ wzwnemx.top
 xtradegrok36.net
 xvtry4.webwave.dev
 xyloflair.site
-yielding-silver-jbttdjgj-dphv5yfd18k5.edgeone.dev
+yodelling-jade-htx2xpo2-dpi016x285vs.edgeone.dev
 ypro0asz.web.app
 zahltorapp.org
 zamonte.net
