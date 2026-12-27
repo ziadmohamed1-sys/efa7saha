@@ -107,9 +107,9 @@ api.commercialbanking.gr.com
 api.sascu.co.com
 arcjams.site
 arunela.shop
+auction-sol-mintdec.pages.dev
 audaxcapital-spain.com
 aureotrinex.club
-babueldana-cloud.github.io
 bafkreiglwl35joa3ltqksgj4lceyczj32dzuv3hucwhoasazdfvi7wpgoa.ipfs.inbrowser.link
 bcode-wallet.firebaseapp.com
 beffacoagu.store
@@ -176,6 +176,7 @@ domelvoria.shop
 drimko.shop
 earnwithzen.com
 easying-f108c.web.app
+eb5sxvh8jxdlloxstuj5b.blogspot.com
 eesnetpk.cam
 ehthtjzvd.web.app
 ekster-us.com
@@ -303,7 +304,6 @@ mienoskarb-pl.click
 mienoskarb.net
 miracluvez.world
 mistralrendecto.digital
-mlogenkucon.webflow.io
 moje-pge.mainplatform.org
 monkzvkwos.blogspot.com
 moretallib.store
@@ -329,7 +329,6 @@ novaravisionai.com
 novictims.org
 nowe-19-09-26-pll.rest
 ns3fb9.hopertasz.top
-obliged-amber-oq3ii5v7-dp9r6vmudknq.edgeone.dev
 octazedrip.site
 ofereta-84512110.cfd
 oferta-7214834.cfd
@@ -409,7 +408,6 @@ sa.aero-an.bar
 sable-wedge.shop
 safeentry.fun
 sarahjanehammond.com
-scotiabank.today
 sdatbmvy.shop
 sdsjsh.com
 secure-check-murex.vercel.app
