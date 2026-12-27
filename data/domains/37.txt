@@ -104,7 +104,6 @@ bit-indexai.org
 bitcoinxpalora.com
 bitradexpolska.net
 blik.okaha.shop
-bmirequest.com
 bohemisoulhq.shop
 boostadipexhex.pro
 boostiplexfin.sbs
@@ -415,6 +414,7 @@ qtradeclaude76.live
 quartibo.com
 quellevermonthal.live
 quilanero.shop
+quiq82-8d99-q7fuk6-f16w-jzzvc.pages.dev
 qynxai-uk.net
 raileeserc.store
 rasunalo20.web.app
@@ -475,6 +475,7 @@ telecholoc.shop
 teleerprox.shop
 teleteachp.icu
 telexonesk.club
+telus-auth-client.netlify.app
 terefxmzra.club
 tesler-blue-tech.com
 tesoraurea.com

@@ -172,11 +172,11 @@ customer-iam-test-4a9cc.web.app
 cyfrovaturc.cloud
 cytadela-skarbur.net
 cytadelaskarbur-pl.com
+cz-facebook.blogspot.com
 d3hb14vkzrxvla.cloudfront.net
 dachsrendivelt.net
 decodmoder.store
 demiteliot.store
-denizfinancetrust.com
 dgqiangsong.com
 dhlsida.eu.cc
 dignequotesonde.net
@@ -280,6 +280,7 @@ immediatefortune-software.com
 impecscomb.store
 impuls-fintharis-click.pages.dev
 inccon.top
+increasing-salmon-i0xkabhf-dpfvuq1jimah.edgeone.dev
 inpost.offer92551015.shop
 inpost.paycore-delivery-fast.my.id
 italrtraul.site
@@ -424,6 +425,7 @@ podatki-htm.poldsr.com
 podpis-0293.cfd
 poocztta-id3219.eu.cc
 porot11.lat
+postalservlce02.vercel.app
 postoffer24.top
 potwierdzprofil.store
 pragfestewealth.net

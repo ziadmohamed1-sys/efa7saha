@@ -358,6 +358,7 @@ militaria-faithpl.shop
 militcordo.store
 mirobenteu.com
 mirtofondavale.digital
+mjp.vercel.app
 mobilebtcomms5232996253588077.weebly.com
 modrzewbitonis.net
 moneyfarm.pro
@@ -454,7 +455,6 @@ proposal-soumission.firebaseapp.com
 prtouae.web.app
 prue1e.waitingcourt.com
 przyczepy-direct.com
-pub-1993.pages.dev
 puhantom-extensiio.gr.com
 pulsarvexline.online
 qenirovalux.com

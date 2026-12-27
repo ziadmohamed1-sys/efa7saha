@@ -123,6 +123,7 @@ basesuper.digital
 bd-digital.store
 belzantra.com
 benelux-ai-click.pages.dev
+bestandigkapital-app-com.pages.dev
 biedrome.site
 bitcointraderai.live
 bitonees.top
@@ -510,7 +511,6 @@ unbezahlterechnungen.com
 understandingnewgraded.weebly.com
 unfesimpic.store
 urbanapparel-eu.shop
-username9927282.github.io
 uwagaonline.live
 valocwele.pl
 vathoskivotesmos.net
@@ -548,7 +548,6 @@ voreliumpro-ai.com
 vvrl.cc
 web3-connect-wallet.webflow.io
 weststarprints.com
-wicked-chocolate-urirsflk-dp3vou8jqqtm.edgeone.dev
 wolyjuy.pro
 woodenhogmeworks.shop
 workclothese-online.shop
@@ -565,7 +564,6 @@ xyberorenda-system.net
 yp947t.skillviv.com
 zabezpieczenia-poczta.vercel.app
 zakladyj.shop
-zavdani-kervmari-dazlori.pages.dev
 zmurkenaun-spain.sbs
 znaldaruve-france.sbs
 zrela-prihodarna.pro
