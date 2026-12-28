@@ -10,7 +10,6 @@
 8862827919-prawnicy.storage.googleapis.com
 95936.eu.cc
 aalborgdagblad.com
-account.swisspost.v6.rocks
 acessochat.vercel.app
 acroeeczem.casa
 administrativ-hjelp.pages.dev
@@ -104,6 +103,7 @@ anodistric.casa
 aoffke.fxcomic.com
 api.commercialbanking.gr.com
 api.sascu.co.com
+aramex.consignment-track.com
 arcjams.site
 arunela.shop
 audaxcapital-spain.com
@@ -127,6 +127,7 @@ bradesco.beneficios-pj.com
 breezfourc.store
 bridgerealst.shop
 brt-etz.eu.cc
+brt-tvu.eu.cc
 brulvaxenai-app.com
 bruvanek-pl.com
 bryncap-system.com
@@ -184,6 +185,7 @@ essorinvexaro-shop.pages.dev
 etcd.pl
 evorax.net
 expertbrandinggroup.cc
+fancy-jade-v7qmuthn-dpoia5yuoroz.edgeone.dev
 farnalsnfnggmmv.site
 faro-phontorio.com
 fenvalorax.live
@@ -226,7 +228,6 @@ get-rubbay-io.wixstudio.com
 glycogest.com
 gooh-id6434.eu.cc
 goroporodew.site
-greenbridgecreditgrouphq.com
 grumble-snood.shop
 guatexgpt.pro
 gumverlyai.com
@@ -505,6 +506,7 @@ vortexfrance.pro
 voubalitiquemono.web.app
 weryfikacja-poczta.vercel.app
 whisppostd.store
+wilful-bronze-belvohcn-dpfeu5y54c9z.edgeone.dev
 wnetrokiva.shop
 workclothesol.shop
 ww-ipkopllog.sportclubfuertaktischenteamsportzeitz.de

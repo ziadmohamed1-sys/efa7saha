@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:55:21.605Z",
+  "generated_at": "2026-12-28T19:30:33.718Z",
   "sources": [
     {
       "id": "openphish",
@@ -7,8 +7,8 @@
       "url": "https://openphish.com/feed.txt",
       "note": "قائمة روابط نصب منشورة، بتتحدث كل ساعة. النسخة العامة فيها حوالي 300 لينك.",
       "status": "ok",
-      "entries": 228,
-      "hosts": 181
+      "entries": 214,
+      "hosts": 169
     },
     {
       "id": "phishing_army",
@@ -16,7 +16,7 @@
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "note": "قائمة مجتمعية بدومينات نصب، مجمعة من مصادر مستقلة. كبيرة، فبنقسمها شظايا.",
       "status": "ok",
-      "entries": 145332
+      "entries": 145525
     }
   ],
   "shard_count": 256

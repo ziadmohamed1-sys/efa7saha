@@ -21,7 +21,6 @@ aldi.cardweaving.shop
 aldi.gcipioneer.shop
 aldi.sideunit.shop
 aldi.wellnessbasket.shop
-aldideals.xelqari.shop
 aldieu.hashadowwolf.shop
 aldimart.aislebayview.shop
 aldimart.aislevista.shop
@@ -48,6 +47,7 @@ allegro.587212.sbs
 allegro.9876543.lat
 allegro.dk039pix742.cyou
 allegro.dk293ghdf684.cfd
+allegro.g920black.sbs
 allegro.id-38247ns4.click
 allegro.oferta-9273.sbs
 allegro.oferta-nr-75089160.sbs
@@ -134,7 +134,6 @@ caldovrenplatform.shop
 capitaledge-ai.com
 carmine-espadrille.shop
 case1001056218521564552966.firebaseapp.com
-casinoroyal-1864.pages.dev
 cccmiejski.shop
 centrumrowerowe.mom
 charles0781.github.io
@@ -188,7 +187,6 @@ dsfuth.bond
 echopressmint.site
 educationservicfr.firebaseapp.com
 efame.com
-elegant-copper-oxkkhsbq-dpi447r3ob4j.edgeone.dev
 elmtablge.shop
 en-safepal.co.com
 eofetta234645.cfd
@@ -287,6 +285,7 @@ kryanexcore-digital.pages.dev
 kup-aukcja09263.lol
 kymasprintapp.club
 lamaniasale.com
+layoutimages-dpjzo6eq7ne5.edgeone.dev
 ldin.uk
 ledgecomstart-home.wixstudio.com
 lfbl8g.hyle.pl
@@ -338,7 +337,6 @@ nolangroup.live
 nordencoreai.digital
 nordiccraft.shop
 nordiqopl.com
-nursing-magenta-qhnykmem-dp0m4225aml3.edgeone.dev
 ofera8932882822.shop
 oferta-4152637.cfd
 oferta-578451.cfd

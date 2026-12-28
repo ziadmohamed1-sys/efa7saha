@@ -28,8 +28,6 @@ aldi.trolleycart.shop
 aldi.wildflamingo.shop
 aldieu.meloredeals.shop
 aldieu.meropicks.shop
-aldimart.galdri.shop
-aldimart.gasken.shop
 aldiuk.hearthbymarket.shop
 alebilet.48851851.lat
 alebilet.87546451.lat
@@ -161,7 +159,6 @@ crestfondex.space
 crtytd-dqotxv.best
 cumbreveloria-es.live
 customerinvoice-534998.firebaseapp.com
-d4-rk.pages.dev
 defrettyu.site
 deichmannonlinecz.shop
 dentallpro.click
@@ -180,6 +177,7 @@ dormavqerio.shop
 dostawkar.lat
 dritefpolice.com
 ducislink.com
+duffy-zorn-static-test.pages.dev
 duru-toplanis.org
 dvondaluron.net
 dwnvszr.bond
@@ -200,7 +198,6 @@ erste.log-in.my
 etsdfgk.bond
 eur.rvrcstore.net
 evenmon-vexis.com
-evolutionary-green-t49krgxi-dp4z05e8u4tk.edgeone.dev
 evri-hub.web.app
 eximiamedical.ro
 exoneproto.casa
@@ -238,7 +235,6 @@ framevocal.store
 freshnrebel.com.pl
 fsherui.com
 fugglerspolska.pl
-fundamental-bronze-s5yh125m-dp9301r8j8o7.edgeone.dev
 garantesure-ai.net
 gglobalbraxen.com
 ghsin52f.lat
@@ -409,6 +405,7 @@ qdorvale.com
 quantauratrade.com
 quantexitalica-soft.com
 quantumfbc.com
+quintessential-emerald-drcjbjux-dpn23lwezwfe.edgeone.dev
 redirectionred33445.blogspot.gr
 redphonix.org
 renatfuddl.casa
@@ -443,6 +440,7 @@ sentaiquy.digital
 sesja-5s0d-pkobiznes-firma.lapaxe.com
 setesdalmonitor.info
 sevcukolina.net
+shallow-white-m4mhld1z-dpwg3tuczu26.edgeone.dev
 shinraicapitalai.com
 shoekikan.sbs
 show-places.com
@@ -466,7 +464,6 @@ strumien-wartoryn.net
 suffrinfer.store
 sunergoscoffee.mom
 suretyhood.pro
-swissid.swisspost.v6.rocks
 sxbauo.matteobaldassarri.com
 szkoleniazgrafikiuzytkowej.info
 t2bhao.cfd
@@ -534,7 +531,6 @@ vlnakapitisk.live
 voices-fb.lol
 vomigbxa.shop
 vortexdigitaltrade.com
-weary-emerald-pbiue6lb-dpjl6t72f0v0.edgeone.dev
 web.whukfcstk.com
 wedfcboiu.web.app
 welcome-bhd-credi.lovable.app
