@@ -60,7 +60,6 @@ allegro.psl0493.sbs
 allegro.zimowa9032.sbs
 allegrolokalinie.pl-87432.cyou
 allegrolokalnie.632313he.top
-allegrolokalnie.852312hh.top
 allegrolokalnie.dl93zxw56.cyou
 allegrolokalnie.hhtmls.sbs
 allegrolokalnie.lokalna-099171.club
@@ -372,7 +371,6 @@ olx.polskapaczka-me.cfd
 olx.smart-93892.cfd
 ondo.sale
 openvpptrade.com
-orange-dp7ty5ppf416.edgeone.dev
 orionguns.com
 orivelanth.com
 orphian.digital
@@ -423,6 +421,7 @@ pub-e88e982cd8064e6ea04036542a4b719e.r2.dev
 pub-f7b0a9d97d464fce9678ad18a7f1e812.r2.dev
 puramercoviabot.live
 purnelo.shop
+quaint-cyan-jkodvxsu-dpdp2vcbw2wl.edgeone.dev
 quantelazzi.pro
 quantumai-platform.shop
 quantumgravitycomputer.com
