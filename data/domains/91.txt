@@ -16,6 +16,7 @@
 8991213898-prawnicy.storage.googleapis.com
 8a-pl.shop
 accounts.m-google.net
+accountsvennsupportservices.co.uk
 actubnpffrteois.firebaseapp.com
 admirable-gelato-3224d0.netlify.app
 adrena-torres.com
@@ -55,6 +56,7 @@ alebilet.pl42672.lol
 algomunsen.online
 alkotasfintrix.online
 allegro-lokalnie.92319281g.shop
+allegro-lokalnie.ddb8e5391574e0b8b71553daca17115d.xyz
 allegro.37327374.sbs
 allegro.583412.lat
 allegro.928212.sbs
@@ -78,7 +80,6 @@ allegro.smr182912yh.pl
 allegro.zakup-24h.sbs
 allegrolokalne.pl-909897942.click
 allegrolokalne.pl-ogloszenie-marekkuleta-11.shop
-allegrolokalnie.1002h9h.xyz
 allegrolokalnie.4653745.top
 allegrolokalnie.50476345762.shop
 allegrolokalnie.5909f2s8rezerwacja.top
@@ -91,7 +92,6 @@ allegrolokalnie.nr-238434.click
 allegrolokalnie.oferta-4735.sbs
 allegrolokalnie.oferta29493729zxyw385927483.shop
 allegrolokalnie.oferta8762497.cfd
-allegrolokalnie.ofeta-142233.sbs
 allegrolokalnie.pi-oferta720461829104718.pl
 allegrolokalnie.pl-447388.sbs
 allegrolokalnie.pl-bh5k.sbs
@@ -424,7 +424,6 @@ poweredbyvr.com
 pragewertum.com
 primeaura-app-ai.com
 primebitprofit.org
-programadementoriaamer-dp4a9ykcgntc.edgeone.dev
 prulkovizan-france.com
 pswpss.sbs
 pub-277c9c40629d4258b3ddc1647aae8807.r2.dev
@@ -451,6 +450,7 @@ rheinkapitalgpt.net
 rimac-ai-wealth.com
 rimasidiog.autos
 riposanagr.cyou
+roblox.ss
 roomtconcu.store
 rumbo-fundorix-pro.com
 rumbofundorix.digital
