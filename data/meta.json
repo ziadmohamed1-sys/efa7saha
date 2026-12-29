@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:38:53.204Z",
+  "generated_at": "2026-12-29T10:07:53.802Z",
   "sources": [
     {
       "id": "openphish",
@@ -16,7 +16,7 @@
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "note": "قائمة مجتمعية بدومينات نصب، مجمعة من مصادر مستقلة. كبيرة، فبنقسمها شظايا.",
       "status": "ok",
-      "entries": 145287
+      "entries": 145414
     }
   ],
   "shard_count": 256

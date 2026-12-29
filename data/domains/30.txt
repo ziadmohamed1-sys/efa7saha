@@ -125,7 +125,6 @@ bosepolska.pl
 brenovia.top
 browser-extens.wixstudio.com
 brt-tme.eu.cc
-brt-tvt.eu.cc
 brzinaportalis.com
 btc-arionix302-it.live
 btc-phloris.live
@@ -336,6 +335,7 @@ nelije.world
 neonail-pl.sbs
 nestuplift.com
 neurotradeai-shop.pages.dev
+nocoin-dpuf6d40qwj7.edgeone.dev
 nord-sternai.net
 novatradeai-fr.live
 nowdailylive.click
@@ -426,6 +426,7 @@ rivervaultessa.store
 rocklandtrust.at
 rwejwldl.shop
 rynovexai.live
+salty-turquoise-lghrrqxa-dpflzdlbox57.edgeone.dev
 sanctuaryhome.shop
 scaliagevo.store
 scarp.quicbix.de
