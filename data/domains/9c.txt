@@ -47,7 +47,6 @@ allegro.micro-47.cfd
 allegro.ofer09128875.buzz
 allegro.oferata-lokalana54389698734.top
 allegro.offer90215.shop
-allegro.pl-42.sbs
 allegro.pl-5ufkc.sbs
 allegro.pl111226.shop
 allegro.pryo4j34nm34889.skin
@@ -71,6 +70,7 @@ allegrolokalnie.ofera-1893.top
 allegrolokalnie.oferta-lokalnie-pl.sbs
 allegrolokalnie.oferta.lol
 allegrolokalnie.ofeta-30503333.sbs
+allegrolokalnie.pl-0196336.icu
 allegrolokalnie.pl-0ferta76123.sbs
 allegrolokalnie.pl-348957j425.sbs
 allegrolokalnie.pl-d-offer22231.sbs
@@ -107,7 +107,6 @@ aurex-trade-ai-romania.sbs
 autotradeai.digital
 avdnzb.odcinek86.forum
 avoirensefx.net
-aydinlibahceler.pages.dev
 balandibra.online
 ballet2026.com
 banglaboxtv.online
@@ -147,7 +146,6 @@ chrotayx.site
 cinematograptthywhoopies.info
 cktrt-vtr2.best
 claim-t8.netlify.app
-claimfinders.co
 clairepartavoir.com
 claravalimeza.net
 coinhdinom.store
@@ -157,16 +155,13 @@ condoaccet.cyou
 coni-base-apps.wixstudio.com
 correo.vaultforlegacy.com
 cryptradefranchise.org
-cs18-ord.paypal-com-aspi-dll.us
 cxzsvoy.bond
 cytadela-fundanis.net
 d1snep81707.servernux.com
 date-millionaire.com
-decuongtienganh-dptgd7yt647g.edgeone.dev
 diamaceler.cyou
 disamalifa.casa
 disjoincar.store
-dist-l0d99rhf-dpsgtsdoqjnr.edgeone.dev
 diysolarsetup.com
 djjefersvang.info
 dk-oferta9157.sbs
@@ -214,7 +209,6 @@ fisios5-sequi72.sbs
 floreofin.com
 foretrendoireai.net
 form-filing.com
-fragile-cyan-8m8shkk7-dpmce71z4isi.edgeone.dev
 frameimitrex500.online
 francoreserviantrade.com
 fritexiumprimotrade.com
@@ -244,7 +238,6 @@ hoza-platownia.net
 hypesikwave.site
 iadmexico-actualizar.weebly.com
 iaswave.net
-ideal-gold-uln7tqkt-dpa3az8bwnuf.edgeone.dev
 ilkineboard.site
 im-ho.com
 immediatenurvault.net
@@ -421,8 +414,6 @@ pravixgpt.click
 prensaespana.info
 profitiofinviora.com
 proglownews1.top
-prominent-magenta-efhfmvwj-dpruxhk6d52o.edgeone.dev
-proud-amethyst-lytzmpcu-dpb6wedv054p.edgeone.dev
 provosuper.cyou
 pub-4bc3921a0ee84b3d8a0fafde3382f8b3.r2.dev
 pub-a7e749e95db643d4acda4c76fea55716.r2.dev
@@ -508,7 +499,6 @@ tepeakvaryum.com
 tepeforpha.store
 terexqylpa.ink
 teveviora.click
-tezotomasyon.com
 threatdefender.info
 tianyaheji888.com
 timber-fondholm.cyou
@@ -537,7 +527,6 @@ varliklanis.net
 velnorexiquantaviotrade.com
 velonario-it.live
 velquarino-app.net
-veltorionbank.com
 verdecaudalencia.net
 vermeilrandange.net
 vexarolynai.net
