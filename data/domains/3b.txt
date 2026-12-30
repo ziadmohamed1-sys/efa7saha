@@ -96,6 +96,7 @@ allegrolokalnie.platnosci.sbs
 allegrolokalnie.smart-96852.cfd
 allegrolokalnie.transakcja704482.sbs
 alphatradeai.digital
+amzn-s-jlrgudvijf.s3.eu-north-1.amazonaws.com
 anbuagencies.com
 anouarchargeur.github.io
 apexcapital2u-es.live
@@ -134,7 +135,6 @@ bradesco.facilidadescliente.info
 brandcinch.casa
 braventhix.com
 brendaviumai.com
-brief-tan-zdf9ef8s-dpmi1tr0fhvf.edgeone.dev
 brightpathora.pro
 brillonodecto.space
 btc-elondis367.live
@@ -204,6 +204,7 @@ equistonefx.store
 eudailyshop.com
 euroeas.shop
 facebook-2-0-dun.vercel.app
+facebook-2022.blogspot.com
 falabella.vercel.app
 fathomtally.top
 feetscarf.top
@@ -252,7 +253,6 @@ getstarted-ledzercdn.wixstudio.com
 growout.top
 gyors-piacitar.digital
 harborecho-vqmtas-fieldpoint.site
-hatch-qj6s0zrf-dp1dbxrgpkmj.edgeone.dev
 helicast.site
 home-cdnblofin.wixstudio.com
 id-handel-mobile-de.aklawfirm.net
@@ -274,6 +274,7 @@ ixjgz9.rupepelokufofilo.info
 jaxorix.com
 jjnegocios.com
 joriloraloledar.com
+juunutel.shop
 jyskstore.shop
 kasvuvalos.com
 keyturn-ai.com
@@ -362,7 +363,6 @@ olx.pl68765.top
 olx.plloferta763254214.sbs
 olx.pm-ogoloszenie97104.cyou
 olx.service-customer.cfd
-ontaptienganhcuoiki-dpss6r7ij6bo.edgeone.dev
 openplus-notification.org
 oppll.weebly.com
 order-eu2059.com
@@ -430,6 +430,7 @@ saarrservices.be
 safe-mva.sbs
 sconftorci.click
 sconnect-cmo.co.com
+scotiabank-io.bootzlet.com
 seapurelab.digital
 secure-prizmex.com
 sekifzfh.shop
