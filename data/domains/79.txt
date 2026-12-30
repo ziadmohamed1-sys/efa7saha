@@ -72,6 +72,7 @@ allegrolokalnie.lokalne-ofety5943.click
 allegrolokalnie.oferta223121.cfd
 allegrolokalnie.ogloszeni30295.sbs
 allegrolokalnie.ogrzewanie4523413.sbs
+allegrolokalnie.order3194.shop
 allegrolokalnie.pi-7571255.lat
 allegrolokalnie.pl-10690337.icu
 allegrolokalnie.pl-aukcja-241367.icu
@@ -85,7 +86,6 @@ allegrolokalnie.pl847.sbs
 allegrolokalnie.plk-6032.click
 allegrolokalnie.pls3lfjjskir21xk.sbs
 allegrolokalnie.propozycja.sbs
-allegrolokalnie.qnm013tndas32.sbs
 allegrolokalnie.zakup.click
 amanhanews.online
 aol-e9a78.web.app
@@ -237,6 +237,8 @@ gowiwe.world
 gtradeapp1.com
 gvsmsf.tomiodeco.com
 halalinvestaiqatar.shop
+handtracking2-dpt499ex8vth.edgeone.dev
+hatch-qp08xm7z-dp253klo2fvy.edgeone.dev
 hondrodox.net
 htzkvwr.cyou
 icatid.info
@@ -430,6 +432,7 @@ saxumfin.com
 scalpr.pro
 schadenfraaeudes.info
 scientific-calculator-canicomp.web.app
+scotiabank.video
 security-server-stat-dice.bolt.host
 serenafondivo.net
 serendipityconclave-platform.com
@@ -526,7 +529,6 @@ welkruvozan.live
 wereosdksodweowerko.site
 wexandravio.shop
 whats-app-beta.vercel.app
-widespread-tomato-4i3odzcr-dpzzqiqs3if5.edgeone.dev
 willowledger.com
 worldmonitord.info
 worldwild.digital
