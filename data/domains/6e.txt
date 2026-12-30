@@ -79,7 +79,6 @@ allegrolokalnie.letnie-okazje874661501.cyou
 allegrolokalnie.lokalna-048261.sbs
 allegrolokalnie.oferta-2113574.cfd
 allegrolokalnie.oferta-748211.cfd
-allegrolokalnie.oferta27198703.shop
 allegrolokalnie.oferta428193.shop
 allegrolokalnie.oferta7128.icu
 allegrolokalnie.ogloszenie3198850903.bond
@@ -531,6 +530,8 @@ uiwire.org
 ukcedarstonepark.com
 ultralaserdisc.com
 up.alfaparf.cl
+usaaaautocreditllc.com
+usaaccessonline.com
 uyhdj.q1h22.pics
 vicious-jade-1v7zkoyc-dpyi4s69xo1d.edgeone.dev
 vietor-tradovin.org

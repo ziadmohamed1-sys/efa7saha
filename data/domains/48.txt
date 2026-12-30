@@ -137,6 +137,7 @@ cornhqcv.top
 corvusintelligenceai.digital
 cozyio.shop
 cronetriumsystems.com
+cryptography-dpaql7s6l3b1.edgeone.dev
 crystalfieldalchemy.info
 csirr.shop
 czechtrust-solutions.pages.dev
@@ -314,6 +315,7 @@ minutrinde.rest
 mirmezimba.cyou
 misyoniks-tr.live
 mnsdkcc.eu.cc
+mnvcnetpy.pages.dev
 monetumotrade.com
 mortezos.shop
 muscuforvi.cyou
@@ -600,6 +602,5 @@ zakladyk.shop
 zamowtu24.rest
 zephcast.site
 zephyrrendiange.live
-zermelo-kervdani-mavlori.pages.dev
 zr9659.craftum.io
 zururevazeno.com

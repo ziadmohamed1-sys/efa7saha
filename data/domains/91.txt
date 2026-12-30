@@ -150,6 +150,7 @@ canfi.pro
 cardservices-fmbnc.web.app
 cartmagicblog.com
 cedroahorrencia.net
+ceratops.help
 clarlichidarialai.sbs
 client-ledgarlive.wixstudio.com
 clufothtorn.live
@@ -172,6 +173,7 @@ czystyadrs.shop
 d-aloxi-200.pro
 damp-glade-5b9a.campbellgrant-janet1.workers.dev
 danceartstudio.live
+dazkari-mavlori-rulmuko.pages.dev
 dedicatedukservers.com
 deepbackoffice.site
 dejunole.digital
@@ -320,6 +322,8 @@ lumarwcart.shop
 lumifuel.site
 macrofatic.store
 manguooutlet.shop
+many-coffee-zldtu6pz-dp4xhnkdqv4k.edgeone.dev
+marked-orange-tu1z4akz-dpevh3e4sqb6.edgeone.dev
 meeting-bonus.firebaseapp.com
 meltavo.shop
 meridian-ai.live
@@ -421,7 +425,6 @@ poweredbyvr.com
 pragewertum.com
 primeaura-app-ai.com
 primebitprofit.org
-promising-coffee-rmh5xu54-dpnynvy3hwsd.edgeone.dev
 prulkovizan-france.com
 pswpss.sbs
 pub-277c9c40629d4258b3ddc1647aae8807.r2.dev
@@ -556,7 +559,6 @@ vinted.pl-buyingdealing7946823.sbs
 vinted.postoffer32.top
 vinted.smart-97582.cfd
 vinted.smart-98572.cfd
-violent-magenta-4bmahanw-dpmshml56arb.edgeone.dev
 vivolucrancia.shop
 voiceofthepublic.com
 vuestrasvoces.com
