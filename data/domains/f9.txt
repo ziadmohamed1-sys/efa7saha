@@ -33,7 +33,6 @@ alebilet.pl-buyingdealing7946823.sbs
 alebilet.pl-jpk12m.sbs
 alebilet.pl-ogloszezenie1928041.shop
 alebilet.pm-sprzedane39275.cyou
-alert-scarlet-xr6pmcfj-dpavlmw7agmj.edgeone.dev
 allegro-lokalnie.37327374.sbs
 allegro.120102g4o.beer
 allegro.129h8974.shop
@@ -208,6 +207,7 @@ finzy7-et74.sbs
 firmavalor.store
 firmeza-contavega.com
 fisios9-dolores74.sbs
+fix-mainnetbugs.pages.dev
 forfizjo-pl.shop
 forjafinlux-soft.com
 forum.wixstudio.com
@@ -288,6 +288,7 @@ mercadonagpt-pt.fyi
 merinoprotect.mom
 metafches.casa
 mgraw.pl
+mild-emerald-axgbivx8-dptj7rrz83r4.edgeone.dev
 mimagyarok.hu
 mirandora.pro
 mlbflorlbo-online.top
@@ -400,6 +401,7 @@ reatorear.web.app
 reaydium.gr.com
 regia-caudencia.live
 rhoeinzuver.com
+rifatwish-dpw3whk0bsq2.edgeone.dev
 rihabpc.com
 ripiainarm.casa
 risperastr.store
