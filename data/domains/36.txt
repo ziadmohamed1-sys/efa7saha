@@ -41,7 +41,6 @@ allegro.kupteraz.cfd
 allegro.o42309129.beer
 allegro.o9043442.sbs
 allegro.ofertaa85494328234.cfd
-allegro.ofeta-19733.sbs
 allegro.offer82885.shop
 allegro.pi-oferta943534.shop
 allegro.pl-8686283652313.lol
@@ -71,7 +70,6 @@ allegrolokalnie.przedmiot4234234.sbs
 allegrolokalnie.vudoferta.sbs
 ample-quotelure.com
 amureo.shop
-amused-apricot-40gxm5zi-dpufo8p3cspf.edgeone.dev
 amzn-s3-glmrenvjbdkv.s3.ap-southeast-2.amazonaws.com
 anchor-equimere.click
 ancoreziotrade.com
@@ -81,6 +79,7 @@ aplikacjaid.pl
 archiveoutlet.shop
 arcocapitranza.pro
 arrosoverk.store
+artificial-silver-leti6rst-dpu41d10lsxh.edgeone.dev
 atleticogptresena.pro
 attmailerl2344.onepage.me
 aurametric.live
@@ -111,6 +110,7 @@ brulvaxenv.live
 bsh-wood.info
 btc-berventia344.live
 btsaiapp-nl.live
+burno.pages.dev
 bursovia-nextron-argentina.com
 byzantium-frieze.shop
 canadovskiy.com
@@ -239,6 +239,7 @@ greatsfidu.store
 gromekaveb.digital
 h1k7w4z.pics
 h333.i3siaw.qpon
+harburg-schwaben.schlusseldienst-serviceportal.de
 hautprofitoire.digital
 helioscore.info
 helmforthmarkets.com
@@ -264,7 +265,6 @@ jjoojusqua.shop
 jjs323e.firebaseapp.com
 juvthorix.live
 kaldrexion.live
-kid-tb-dphz1kaxfgoj.edgeone.dev
 kinuscell.site
 klarawalimeza.digital
 koladanormf.com
@@ -303,7 +303,6 @@ mercadolibresolution.pro
 mercivanta.net
 meridalisappgreen.com
 metafb-4p2hl40.web.app
-metropolitan-coffee-vpzyf2pl-dp1yrptpbvpu.edgeone.dev
 meylayeninesil.com
 mikacacaodelight.com
 mirait.web.app

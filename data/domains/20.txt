@@ -70,7 +70,6 @@ allegrolokalnie.awdwa.sbs
 allegrolokalnie.dk-fk8128gc.sbs
 allegrolokalnie.dn-produkt562906.sbs
 allegrolokalnie.kupterazz.shop
-allegrolokalnie.letnie-okazje238745715.cyou
 allegrolokalnie.lokala-ofera89121.cfd
 allegrolokalnie.lokala-ofera91824181.shop
 allegrolokalnie.lokalna-oferta637844.sbs
@@ -271,6 +270,7 @@ introstami.store
 ioapp-trezstarts.wixstudio.com
 iostart-apps-trexon.wixstudio.com
 italfinovax-pro.sbs
+itchy-brown-tpwd615f-dp61kjb5g4jj.edgeone.dev
 ivandrex.shop
 j2m.l6iqbf.qpon
 jaugeonmetrics.store
@@ -514,7 +514,6 @@ tejeearthnet.beer
 teleeaderp.club
 teleerxqua.help
 teraovashift.site
-tereqhxwna.yoga
 tevecorly.click
 thankmiago.cyou
 the-xylmedunqoravel.com

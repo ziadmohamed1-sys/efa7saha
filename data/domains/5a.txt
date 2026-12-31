@@ -74,7 +74,6 @@ allegrolokalnie.cmo382012-4502-1.help
 allegrolokalnie.dk-g923480023.cyou
 allegrolokalnie.dm-91736.cyou
 allegrolokalnie.eoferta.sbs
-allegrolokalnie.letnie-okazje746132786.cyou
 allegrolokalnie.lokala-102120.lol
 allegrolokalnie.nr-7483298349242.sbs
 allegrolokalnie.oferta237451.cfd
@@ -323,6 +322,7 @@ mentecripto.online
 meta-page.activate-badge.com
 metamask-pc.org
 mistyridgecraft.info
+mm-lzw.pages.dev
 mt-e0a64.web.app
 mudriprinostektrade.com
 mvied.cyou
@@ -392,6 +392,7 @@ pl-412kk42.cfd
 pl-76273h926272oferta99282738.sbs
 pl-oferta853654898.cfd
 pl-oferta89657082415.shop
+pl-oferta9230633.icu
 pl-ritualsbeat.shop
 plenadigitoria.com
 poladtkacc.com
