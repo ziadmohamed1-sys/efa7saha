@@ -11,6 +11,7 @@
 a298iu.hyle.pl
 abstrakt-shop.art
 account-verification-gateway.netlify.app
+accountverification-amazon.com
 affinexisagent.live
 affittocasaimmobiliare.com
 aizdiharai.sbs
@@ -105,7 +106,6 @@ beggingworld.com
 beurswinsttrek.digital
 bharatprosperity-app.com
 binance-promo-code.vercel.app
-birthdaycake-dpp9cqrc16ru.edgeone.dev
 biseracces.autos
 bitcoinprimetrade.com
 bitcoinprofit.click
@@ -225,6 +225,7 @@ fisio9-explicabo12.sbs
 fisios7-odit29.sbs
 flat-block-7efe.mortimerflorencio96022j2-70b.workers.dev
 fluxussoftware.digital
+fond-coffee-pxjaxcoy-dpmz11hd7ofg.edgeone.dev
 forgecapmoor.shop
 formsilk.com
 forologikesenimeroseis.web.app
@@ -420,7 +421,6 @@ quiet-meadow-fa19.ccuinynbriixcrv.workers.dev
 rastuxor.digital
 red-flamess.cam
 redbrlogri.autos
-renewed-plum-gvksafvj-dprrpntryzd8.edgeone.dev
 rensparevoll-norway.digital
 rentaclaire.shop
 restewardom.net
@@ -444,7 +444,6 @@ sfromiledra-ai.net
 sgangdasym.casa
 shadomegal.store
 shop.vjvvjvz.shop
-shopee3255.blogspot.com
 showecunni.store
 silafinobliatrade.com
 skonhed.digital
@@ -554,8 +553,10 @@ xiontra.site
 xorvila.pro
 xyvrenpeak-gpt.com
 y4n6ks.lat
+ymeilyontv010.pages.dev
 z-instagram.blogspot.com
 zahltorapp.net
+zany-black-wilemqyl-dpib6st914r4.edgeone.dev
 zdjeciadodokumentow.live
 zelvioncarthis.com
 zolontrixfin.org

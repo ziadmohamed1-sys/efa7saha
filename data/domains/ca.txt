@@ -56,7 +56,6 @@ allegro.587423.sbs
 allegro.774721.lat
 allegro.jadespread.sbs
 allegro.letnie-okazje8874905804.cyou
-allegro.marsh-3.sbs
 allegro.olx-of3rta98754.top
 allegro.pi-8592185.lat
 allegro.pl-897124.cfd
@@ -86,7 +85,6 @@ allegrolokalnie.panel-ogloszenia0928.lol
 allegrolokalnie.pi-512816.lat
 allegrolokalnie.pk-dostawca926inpost.cyou
 allegrolokalnie.pl-34y78965.sbs
-allegrolokalnie.pl-4729483.shop
 allegrolokalnie.pl-ofer721429ta.cfd
 allegrolokalnie.pl-oferta73828482.shop
 allegrolokalnie.pl-ogloszezenle678142.shop
@@ -146,6 +144,7 @@ cavalsigni.cyou
 choinkowydom24pl.shop
 cinecour.com
 codruassetv14.net
+complex-maroon-qnah8dhc-dp3ehez5xkvn.edgeone.dev
 connect-lacextensn.wixstudio.com
 connect-ledgecdn-eng.wixstudio.com
 connect-pages-axway.pages.dev
@@ -308,7 +307,6 @@ matureanpartners.store
 maxis-x.shop
 meecareers.com
 metamask.webopens.com
-mfacebook.vn
 milorflana.cyou
 monocskept.casa
 monsteadoria.net
@@ -317,6 +315,7 @@ mtquzzrykfbmcwhksulf.supabase.co
 mudralix.com
 my-obsidianedgeaiapp.net
 myguidewell.com
+mylihiaqisy.autos
 nairapulse.pro
 natureseggcellence.net
 negociacaoia.click
@@ -366,7 +365,6 @@ oojhh.net
 orenthiovector.digital
 ortusfintrade.com
 otomoto-24aadf43g.icu
-overmsusti.cyou
 page-loading-squad-10008744.firebaseapp.com
 pagvoraai.net
 patrijaugerie.net
@@ -447,6 +445,7 @@ serfandtereg.site
 sesja-4j6x.wladze-pkobiznes.com
 shoeipolska.com
 skurvorizan-romania.com
+smg5740nxn.cc
 snapeuraxfinplatform.digital
 solamurionsiy.com
 solsticecorevia-ai.net
@@ -458,10 +457,8 @@ starttrexo.wixstudio.com
 steadytermgainry.net
 storeatonline.shop
 stronrecoa.store
-sufficient-teal-frg9pat7-dp6zr4b70qfh.edgeone.dev
 suiteapp-hubtrzxor.wixstudio.com
 sunveilguild.digital
-synxutilities-dpgv6dybixx5.edgeone.dev
 system-73.com
 t7qr.g9q5b1m.pics
 t7zs1k.cfd
