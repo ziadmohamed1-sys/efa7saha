@@ -74,7 +74,6 @@ allegrolokalnie.cmo382012-4502-1.help
 allegrolokalnie.dk-g923480023.cyou
 allegrolokalnie.dm-91736.cyou
 allegrolokalnie.eoferta.sbs
-allegrolokalnie.letnie-okazje746132786.cyou
 allegrolokalnie.lokala-102120.lol
 allegrolokalnie.nr-7483298349242.sbs
 allegrolokalnie.oferta237451.cfd
@@ -167,7 +166,6 @@ dattiechima.cyou
 dcg7wx0jdvlnn-pages-dev.translate.goog
 defencelawtrade.com
 deichmann.mojalekaren-sk.sbs
-delicious-orange-pl144wfl-dpsvqsi1ogxt.edgeone.dev
 derinkarzade.com
 dgsefghh.github.io
 dhlvzts.eu.cc
@@ -270,7 +268,6 @@ jewelry-sales.shop
 jjs323e.web.app
 jmjubiler.mom
 jmmsafeguarding.com
-jolly-aqua-57meem3q-dpm2dmrj6a50.edgeone.dev
 jolvico.com
 jopasidask.shop
 jqw.poladtkacc.com
@@ -302,7 +299,6 @@ lavoixdessages.com
 ledger.live-com.io
 ledgeranity.com
 ledgrecdn-appstart.wixstudio.com
-ledzer-live.square.site
 legalnestora.info
 lidatstore.shop
 lidlitsconto.com
@@ -497,6 +493,7 @@ thecoffeecup-gift.com
 thombansen-classic.infra-struktur.eu
 thresungua.store
 thriftyparcel.shop
+tinfun.pages.dev
 tochelduva-ai.com
 topdance.mom
 topvut.top
@@ -551,6 +548,7 @@ xh.ks6gdt.qpon
 xixochaine-fr.live
 xjxmart.store
 xn--albilet-b9a.pl-ogkbc.sbs
+xwpb53e-h30e.vercel.app
 yondnahome.site
 zabezpiecz.click
 zaffre-mullion.shop

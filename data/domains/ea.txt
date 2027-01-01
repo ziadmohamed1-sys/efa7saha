@@ -49,7 +49,6 @@ allegro.9825x212v1.top
 allegro.dk-fk695.sbs
 allegro.kupujlokalnie-pl.sbs
 allegro.oferta-0283.sbs
-allegro.ofeta-9543.sbs
 allegro.panel-oferta8431.lol
 allegro.pi22nz523.cyou
 allegro.pl-23847a7.sbs
@@ -85,6 +84,7 @@ allegrolokalnie.pl-oferta27991279.click
 allegrolokalnie.pl-oferta376291784.cfd
 allegrolokalnie.pl-oferta74325.cfd
 allegrolokalnie.pl-oferta757.cfd
+allegrolokalnie.pl-oferta914896.cfd
 allegrolokalnie.pl-ogloszenie5722931873.lol
 allegrolokalnie.pl76453.top
 allegrolokalnie.produkt930212.sbs
@@ -111,7 +111,6 @@ azlsbjuzpybdq.shop
 azureinvestmarksoftware.com
 azxdrct.bond
 b3y6x8.lat
-balanced-gray-ebfsdbri-dpz0quuh4szt.edgeone.dev
 banglesons.com
 bastecanza.com
 bastilleinfotech.com
@@ -245,7 +244,6 @@ foldparis.com
 framtida-no.com
 frastingor.casa
 frsfrid.firebaseapp.com
-gateway.hamishmckeown.com
 gestionlibnc.beneficios704.workers.dev
 gestrauss.shop
 ggobywatel.vercel.app
@@ -306,7 +304,6 @@ lahorefundmere.live
 lampoinvestecto-it.live
 landmarkcu.us.com
 leonairsoft.com
-lexical-magenta-drnio0sd-dprc9fd2jbf0.edgeone.dev
 livestart-legurlive.wixstudio.com
 lnpoct.vz5nve.top
 lokalna-ofeta29097321.sbs
@@ -318,7 +315,6 @@ m8bs8x.cfd
 major-fundpro.com
 managirate.casa
 manduintug.store
-marvellous-apricot-nxujuqp9-dprhobgdr2mk.edgeone.dev
 masuccimarkets.com
 meblesxtudio.shop
 meblovixa.shop
@@ -491,7 +487,6 @@ spotcormax-hub.com
 spoteteleo.store
 srebro-kapitark.click
 stakeli-soft.com
-starknews.pages.dev
 stay-lane.com
 steadhoardgroup.store
 stibits.com

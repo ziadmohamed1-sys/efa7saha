@@ -8,6 +8,7 @@
 587423.sbs
 6570615902-prawnicy.storage.googleapis.com
 83.f1izsv.cfd
+86c4420cr-remove-zoom-focus.staging.carform.io
 9871499.akademiabiznesu.de
 a64d5t.ewron.pl
 abuse.company
@@ -70,7 +71,6 @@ allegrolokalnie.awdwa.sbs
 allegrolokalnie.dk-fk8128gc.sbs
 allegrolokalnie.dn-produkt562906.sbs
 allegrolokalnie.kupterazz.shop
-allegrolokalnie.letnie-okazje238745715.cyou
 allegrolokalnie.lokala-ofera89121.cfd
 allegrolokalnie.lokala-ofera91824181.shop
 allegrolokalnie.lokalna-oferta637844.sbs
@@ -151,7 +151,6 @@ cashflowxx-click.pages.dev
 casteluniva.info
 castillodetabernas.com
 catbdsc.com
-caz-49.pages.dev
 ccpcusco.org
 claim-fb.netlify.app
 cofanolucriaria.com
@@ -323,6 +322,7 @@ metaphysicalsmubbgglers.info
 meusemarchitage-nl.live
 mevrixor.com
 modussyncki-de.live
+monero.com
 monespace03.com
 mozidr.lovable.app
 my.checkshopee.com
@@ -350,6 +350,7 @@ nuclearelectrica.net
 obligoria-ai.live
 ochre-cargos.shop
 oiotllxpl.pefo36da.shop
+okkake-zoom-cmtffyz2.pages.dev
 oltreaddic.autos
 olx.28396342376236.sbs
 olx.487812489.lat

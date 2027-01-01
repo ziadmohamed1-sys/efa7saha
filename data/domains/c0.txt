@@ -110,6 +110,7 @@ app.bonusclientepremiado.click
 aptekaolmed-sprzedanie.shop
 aqvebrut.site
 arthawealth.org
+arthroviaai.pro
 arvenpunto.com
 arvestisonline.com
 assets.devdesenvolvimento.com.br
@@ -172,7 +173,6 @@ clarofinlore-ai.live
 cloud-speicher-billing.storage.googleapis.com
 coastonline.shop
 coffefaler.cyou
-coinbase-109015.square.site
 coldcodesoftware.com
 contrploug.casa
 cooperative-mind-323781.framer.app
@@ -224,7 +224,6 @@ essorprime.digital
 etonwilcox.com
 eurbandenimstudio.com
 eurosense.digital
-evident-scarlet-4gum1wug-dpq8no1mtd04.edgeone.dev
 exaltcucko.cyou
 exodustradingai.digital
 exotraderengine.com
@@ -286,6 +285,7 @@ hakujyudo.com
 hautviontrade.com
 head-powder.com
 helmmarginvale.pro
+hexo-main-dp09pntt5w7d.edgeone.dev
 home-pldlh.lat
 homes-bittunixx.wixstudio.com
 hyaencatca.casa
@@ -317,6 +317,7 @@ kitteehdesign.wixstudio.com
 kocholdinginvestmentprogram.click
 kravikpr0of-au.com
 krusna-pokladerplatform.com
+kufv49d-h30d.vercel.app
 kusamaki.com
 kylorexa-28.pages.dev
 l-npostpolska-cligo46.nh5tin.cfd
@@ -345,7 +346,6 @@ meravoq.live
 mergixo.shop
 metacenter-case100023532155.firebaseapp.com
 metahardly.click
-mfacebooks.com.vn
 mijn.overheid.nl.berichtenbox.l42j88pmqpu8u3kpp79u7apxylrdtdj5kp78nxym4296uec8xibj.luizmatoso.com.br
 mintorgroup.store
 mirelqanthvorzelyx-fr.live
@@ -439,7 +439,6 @@ promocjapaliwowa.shop
 promptiplexark.it
 psiofuddash.site
 pub-12be04dcf45c436ab3e148dd0d7444f1.r2.dev
-pub-308adf9af98540469925fe9160573df7.r2.dev
 pub-381d39c904b34f5f94ecbf00cf635325.r2.dev
 pub-5c6f7437a3044d9aa51e5cda2e474df4.r2.dev
 pub-796f76b5c7b74957b18029807fe7c78e.r2.dev
@@ -485,6 +484,7 @@ silna-notownica.net
 sm9rtkeyxertic9.weebly.com
 smar93201-20.courses
 snaidero.expert
+snapshot-layerzero.pages.dev
 soluciones-glamvexapp.com
 spergthoki.store
 spitefullooer.info
@@ -572,6 +572,7 @@ whtchl.com
 wimegeunlei.click
 ww1-secur-poczta-polska.pokkyvan.com
 x8mq9rn.casa
+xenujaiqyva.autos
 xkahkr.apcos.pl
 xrplatform.live
 ygrmedia.com

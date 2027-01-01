@@ -58,12 +58,9 @@ allegro.pl-nd0produkty0277259162.sbs
 allegro.pl-oferta610294.sbs
 allegro.pl-oferta90230982390.cfd
 allegro.pl66zs537.cyou
-allegrolokainie.pl-909897942.click
-allegrolokalne.pl-484378755.click
 allegrolokalnie.27834618374426.rest
 allegrolokalnie.812378167348362.rest
 allegrolokalnie.81622c567.top
-allegrolokalnie.85742.lat
 allegrolokalnie.aukcja-98652147.cfd
 allegrolokalnie.di-dostawczak928016.cyou
 allegrolokalnie.directshop.sbs
@@ -95,6 +92,7 @@ archivae.xyz
 arqoboost.blog
 arqomendrix.shop
 arredounico.com
+atlastv8.pages.dev
 aurilux-syncv11.live
 avenir-ai-pl.com
 avenive-solvoral.cfd
@@ -107,7 +105,6 @@ bitbenel.net
 bitradexpolska.com
 bitsoft360app.com
 bluewisefintrionsoft.com
-blushing-yellow-ejivxdsa-dphggeqxa1mv.edgeone.dev
 bochpl.shop
 bodzioopl.shop
 bohatintrade.com
@@ -297,9 +294,9 @@ mercovia.live
 meridyensuaritma.com
 meritholdholdings.digital
 meta-ad-account-support.statichost.page
-metalmulishastyle.com
 middlefloridas.primesummit.icu
 misty-smoke-52ea.grettahunt711846gwcbxld0.workers.dev
+mn7ysj.tokeonptiket.com
 mobilepay-mitld.firebaseapp.com
 mobywatel.info
 mperutyy.web.app
@@ -334,6 +331,7 @@ online.orchestrasmusicor.com
 opalvoyagerguild.digital
 orlen.click
 ornesty.cyou
+orthodox-lime-mfimwxe4-dprkgp1t1nj0.edgeone.dev
 oteyrblade.site
 ou0t4j.purepathmedia.com
 owxiliyq.shop
@@ -439,7 +437,6 @@ sysenchuan.com
 szy.svip-pl.com
 tallafin.com
 tanasc.shop
-tasteless-rose-vbumtzpl-dp9r0wqijd55.edgeone.dev
 tdwd.expresd0staw.cfd
 telecisxsu.work
 telecominsight.com
