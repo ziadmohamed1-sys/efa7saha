@@ -25,7 +25,6 @@ aldieu.naveriselect.shop
 aldieu.uveriselect.shop
 aldieu.willowly.shop
 aldimart.miskar.shop
-aldiusa.jyntracart.shop
 alebilet.5788185.lat
 alebilet.8756352.lat
 alebilet.dk-fk7348gc.sbs
@@ -48,7 +47,6 @@ allegro.lokalna-oferta7849301.lol
 allegro.oferta5662313123184525421.sbs
 allegro.pk-autethicator5163spz.cyou
 allegro.pl-89384051.click
-allegro.pl-oferta983791.sbs
 allegro.pl-oqloszenie843793544353444654645452434523764.sbs
 allegro.pm-pakunek62914.cyou
 allegro.rustzen.sbs
@@ -72,6 +70,7 @@ allegrolokalnie.zamowienie39218.cfd
 allocwick-ai.com
 amplatesours.com
 anfragekaufers.sbs
+apexten-dpc0k1d0ji8q.edgeone.dev
 aptekageminil.pl
 arachgale.store
 arreterlesdegbachi.web.app
@@ -150,6 +149,7 @@ domzen.shop
 doreanta.com
 douofficial-pl.com
 dplusrenewal.com
+due-yellow-wbrfamg1-dp2yetkdkrm2.edgeone.dev
 dvilku.sbs
 dycaqoe.com
 dzxcrvo.bond
@@ -163,6 +163,7 @@ elmoravix.shop
 engmatl.com
 eternalivingco.com
 euryllucub.store
+excess-peach-erqqxe0b-dp8ympganw0i.edgeone.dev
 exergarroc.store
 exoduswallet.odus.to
 exolvianustrade.com
@@ -180,11 +181,11 @@ fisios4-est76.sbs
 fisios6-eos82.sbs
 fisios8-non51.sbs
 flammerentelleai.digital
+fobbeiponi.casa
 foretrendoire-ai.digital
 fulgorluxentsolution-com.pages.dev
 g3c7m2k.pics
 gammpadeck.site
-gazetefestivaltv.com
 getaperty.eu.cc
 gongarexpress.com
 googleplaiby.com
@@ -206,13 +207,13 @@ hubs.ly
 hulajnoga32523243.pl
 huzone.digital
 hw7393.craftum.io
+hyftfr5ftftr.github.io
 idntf.pl
 idpozycja2352352.sbs
 igfq9m.webwave.dev
 immediate-iplex.com
 immediatebienestar-platform.com
 imperialgo.org
-incanmuser.cyou
 inpost.paypay-pl4.web.id
 inpost.sprzedacwonlin1ne.cfd
 instant16xrenova.click
@@ -240,7 +241,6 @@ kit-team.top
 kleinanzeigen.erfahrungsdienst.de
 kormiza.shop
 krakow-rynowekta-bot.net
-kryptic-server.com
 kurtarankit.com
 landeavoirecto-fr.live
 lbjcyl.com
@@ -368,6 +368,7 @@ quantrex-blaze.org
 quantumcroatia.net
 qubicast.site
 raby-extenison.wixstudio.com
+raspy-teal-tgca83ew-dpp54ht1dfn9.edgeone.dev
 re-register-device.firebaseapp.com
 redorange-54175.firebaseapp.com
 regentvaultis.space
@@ -448,7 +449,6 @@ truly2-rerum17.cfd
 truly5-iste9.cfd
 truly6-odio48.cfd
 truly8-iure55.cfd
-tuktukvpn.net
 u8ezoe.top
 ubsquantuminsight.click
 ukhonor.net

@@ -138,7 +138,6 @@ business.blueverify.workers.dev
 bwgy96f-h17f.vercel.app
 bystrziskohrd.com
 caisseing-cab8a.firebaseapp.com
-canadsky.com
 cancel-heartland-database.firebaseapp.com
 cancelkly-northstar-user.firebaseapp.com
 capitalheritage-invst.net
@@ -557,7 +556,6 @@ v-pl-830192.eu.cc
 v5pk8n.icu
 validateroomstay.com
 varinogrove.com
-vbucksmasterpiece.pages.dev
 verdantwertstonefakeimplied.com
 vermilion-belt.shop
 vinted.1515155.shop
