@@ -1,4 +1,3 @@
-11horses.pages.dev
 17672a94.vcstrading.com
 1bh2y2.skin
 21344.weebly.com
@@ -76,7 +75,6 @@ allegrolokalnie.lokalna-ofera9123491296.shop
 allegrolokalnie.oferta-id3829691052.shop
 allegrolokalnie.oferta-pl.shop
 allegrolokalnie.oferta39403840234.cfd
-allegrolokalnie.oferta3948374838394.shop
 allegrolokalnie.oferta41233.sbs
 allegrolokalnie.oferta612169257362.cfd
 allegrolokalnie.oferta62783.cfd
@@ -102,7 +100,6 @@ anti80.com
 apollo-inv.ltd
 appsuites-trzor.wixstudio.com
 argentixcapital.net
-arjarabet.com
 artigloballojistik.com
 aurevia-gpt74.online
 avvedcucko.casa

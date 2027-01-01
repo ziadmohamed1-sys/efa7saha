@@ -88,7 +88,6 @@ allegrolokalnie.lokalna-49382.sbs
 allegrolokalnie.lokalne-oferty.cfd
 allegrolokalnie.nr-238434.click
 allegrolokalnie.oferta-4735.sbs
-allegrolokalnie.oferta29493729zxyw385927483.shop
 allegrolokalnie.oferta8762497.cfd
 allegrolokalnie.pi-oferta720461829104718.pl
 allegrolokalnie.pl-447388.sbs
@@ -121,6 +120,7 @@ baryczznak.top
 bazyliarestauracja.mom
 belfastmugs.com
 beserka.bond
+betkeytv01.pages.dev
 bienestar-jorge.online
 bienvenuefr.com
 bikeretails.xyz
@@ -148,7 +148,6 @@ canfi.pro
 cardservices-fmbnc.web.app
 cartmagicblog.com
 cedroahorrencia.net
-cio-1213.pages.dev
 clarlichidarialai.sbs
 client-ledgarlive.wixstudio.com
 clufothtorn.live
@@ -280,6 +279,7 @@ investmentplatform.live
 investonpulse.com
 iotrexor-suiteapps.wixstudio.com
 iyanyijie.com
+jackpotx500.pages.dev
 jcengod.shop
 jdmuxy.brickster.pl
 jengafinance.net
@@ -411,6 +411,7 @@ pl-payu-order-7395292.cfd
 pl-payu-orderpay.my.id
 pl03.site
 pl19z702u.cyou
+plain-scarlet-j0qbp4hy-dpnqqkxl0e8q.edgeone.dev
 pledgary-ai.com
 plpertiosgitojirihiroko.com
 pmcforlando.net
@@ -471,6 +472,7 @@ sklepmartes.sportvisioneu.com
 smartcapitalai.pro
 snapavage400.live
 socletresorance.digital
+soichiro-othellogame-dp4p3ak01mph.edgeone.dev
 solidaavalumbre.com
 solidenegocerine.net
 sostasoppr.casa
@@ -577,7 +579,6 @@ xv3.lg8ems.top
 xylnthetxan.site
 y1vcfa.webwave.dev
 yahoomail52.wixsite.com
-yl-dprdxgn6n4bw.edgeone.dev
 yuta-finoliccipro.com
 z7qn4xr.qpon
 zoeedn.com
