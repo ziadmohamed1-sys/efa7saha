@@ -111,6 +111,7 @@ asvedole.web.app
 atlanticwebsite-99bba.web.app
 attoremanc.autos
 aus-sydney-0365.web.app
+auth.pissfantasies.com
 authenticatorsteamfn.com
 autopilotia.net
 autoverkaufenneustadtde.de
@@ -119,7 +120,6 @@ avoiresane-be.com
 awvgj.com
 axonbuildu.site
 axonmeter.site
-azeioaz.blogspot.com
 bafkreigyped3vujncylxpxgcic2qkilfqfhlxqeoluzc54eadce5xudzya.ipfs.inbrowser.link
 bancol-three.vercel.app
 bancomasterai.com
@@ -179,7 +179,6 @@ denvixa.xyz
 diamentzyskura-ai-pl.com
 dicordiffa.store
 digitalvermogenengine-com.pages.dev
-digitalvisiondaily.com
 directvalor.net
 distitetra.store
 dk86we436.cyou
@@ -211,7 +210,6 @@ examiuzzol.casa
 exitor-luxerise-system.com
 exponiendonorvenvault.net
 eyekingbitnex.org
-fair-tomato-j0xedz8p-dp3sav8r0i6n.edgeone.dev
 faslinerhgot.lovable.app
 favolcorro.store
 fervidarenditura-it.net

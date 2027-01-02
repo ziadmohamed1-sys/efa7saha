@@ -14,10 +14,8 @@ acpldpde.sbs
 addinfin.world
 addocterra.casa
 adobe-esign.ams3.cdn.digitaloceanspaces.com
-adsniac-webapp.vercel.app
 advtsrz.bond
 aeinpoat.hair
-aerfeg.icu
 aggrorosti.casa
 agritechza.com
 aimstrade.net
@@ -153,7 +151,6 @@ cn.ico-binance.com.cn
 coinhouse-fr.net
 collateralvaluepoint.com
 compabarbu.net
-compatible-orange-uklgwa7c-dpl8g5expntn.edgeone.dev
 confishipw.store
 crestfundgrove-ai.net
 crestpoint.live
@@ -199,6 +196,7 @@ eu.drmartenseurope.com
 eubaine.info
 evo-plata.org
 evsemchidul442.wpenginepowered.com
+exact-ivory-mpeqvlud-dplajiknkneu.edgeone.dev
 exantrio.com
 exod-apps-web.com
 exploreuphold.zapier.app
@@ -259,7 +257,6 @@ helixvoratrade.com
 hergzomei.firebaseapp.com
 hervqel.shop
 hickorypeg.shop
-hintharmin-1-dpoqpgyf8sk8.edgeone.dev
 hispeedmail00.flazio.com
 holdfastyachtdeliveries.com
 homeorento.com
@@ -274,7 +271,6 @@ ie-aldi.ryntexllc.com
 immediate-alpha.app
 immutable-bitwavesoftware.com
 impulscrescente-ai.org
-inappropriate-bronze-m2lhs76f-dpi4n96s6akz.edgeone.dev
 infestrana.autos
 infinit-ai.pro
 ingroockst.cyou
@@ -383,10 +379,10 @@ olx.zamowtu24.xyz
 omarosa.mom
 omgshoppro.com
 oolx-2x25.q1jylr.qpon
+opticajoys-dpckqxf87kqs.edgeone.dev
 optimint.site
 optrlyticsboost.site
 ordinunexe.cyou
-other-azure-hkmyrdtv-dp1t7nfkti1i.edgeone.dev
 ovkr.kmxuengka.sbs
 ozxrtve.bond
 p-petla-lodz.lovable.app
