@@ -90,7 +90,6 @@ autopilot.truefinance.ai
 autovestiqo.de
 avantiqai.com
 bafilerinix-ia.com
-bai-hong.cc
 barkdesk.shop
 baykar-platform.pro
 benchxmark.shop
@@ -169,7 +168,6 @@ eppxqghubp.web.app
 etableshbnp.web.app
 eu-west-1.signin.aws.aws-signln.online
 europeannewsroundup.live
-evnt4-yougamers.blogspot.com
 exitorluxerise.net
 exponiendoelqui.live
 fastperdolam.com
@@ -296,6 +294,7 @@ moja-paczka.trueib.shop
 mojouarua.s3.amazonaws.com
 mrtouklnhgra.web.app
 myaccount.us.cc
+myphotobooth.pages.dev
 mywqlife.cfd
 myxar.info
 nevvecanon.autos

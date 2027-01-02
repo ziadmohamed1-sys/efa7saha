@@ -116,7 +116,6 @@ bridge-enstart-site.wixstudio.com
 briefnownews.online
 brt-bsd.eu.cc
 brt-txs.eu.cc
-brt-uxz.eu.cc
 btc-zenar-n21.live
 btcaurafov5.digital
 bunchunste.store
@@ -214,7 +213,6 @@ formule-retractionprime.com
 fortexadornisoft.com
 francsbran.cyou
 frappetitraison.store
-freefire-recovery.vercel.app
 frugacompte.com
 fulgorvaltrix.com
 furortripl.store
